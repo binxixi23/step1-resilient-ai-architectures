@@ -1,7 +1,7 @@
 # Step 1: Resilient AI Architectures & Systemic Threat Modeling
 
 ## 📌 Project Overview
-This repository serves as **Step 1** of my advanced AI Security research journey at Houston Community College. It focuses on theoretical architecture analysis, system-level trade-offs, and proactive threat modeling for the world's leading AI deployment paradigms: Third-Party Cloud Compute, Algorithmic Constitutional Safety, and Orbital Mesh Networks.
+This repository serves as **Step 1** of my advanced AI Security research journey at Houston City College. It focuses on theoretical architecture analysis, system-level trade-offs, and proactive threat modeling for the world's leading AI deployment paradigms: Third-Party Cloud Compute, Algorithmic Constitutional Safety, and Orbital Mesh Networks.
 
 The goal of this project is to shift the security narrative from reactive application-level patching to proactive, infrastructure-first defense.
 

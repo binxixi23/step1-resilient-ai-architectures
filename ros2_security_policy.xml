@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SROS2 Governance and Access Control Policy Profile -->
+<policy>
+  <enforcement>
+    <!-- Force authentication, encryption, and signature validation across DDS -->
+    <crypto_enforcement>AUTHENTICATE_AND_ENCRYPT</crypto_enforcement>
+  </enforcement>
+
+  <node name="sentinel_clean_core_node">
+    <!-- Restrict permissions: This core node can only subscribe to verified sensors -->
+    <allow>
+      <subscribe topic="/camera/edge_yolo_objects" />
+      <subscribe topic="/navigation/target_pose" />
+      <publish topic="/robot/status_telemetry" />
+    </allow>
+    <deny>
+      <!-- Explicitly block unvetted network inputs from changing motion variables -->
+      <subscribe topic="/navigation/cmd_vel" />
+    </deny>
+  </node>
+</policy>
